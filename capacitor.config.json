@@ -1,0 +1,6 @@
+{
+  "appId": "com.ganit.abhyaas",
+  "appName": "Ganit Abhyaas",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
