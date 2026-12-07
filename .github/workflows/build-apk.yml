@@ -20,6 +20,9 @@ jobs:
           cp icon.png splash.png resources/
       - run: npm install
       - run: npx cap add android
+      - name: Set version
+        run: |
+          sed -i 's/versionCode [0-9]*/versionCode 3/; s/versionName ".*"/versionName "1.2"/' android/app/build.gradle
       - name: App icon (optional)
         continue-on-error: true
         run: npx @capacitor/assets generate --android --iconBackgroundColor '#101B2E' --iconBackgroundColorDark '#101B2E' --splashBackgroundColor '#101B2E' --splashBackgroundColorDark '#101B2E'
